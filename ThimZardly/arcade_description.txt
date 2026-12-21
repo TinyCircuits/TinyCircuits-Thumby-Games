@@ -1,0 +1,19 @@
+ThimZardly
+
+A tiny first-person dungeon RPG. Explore random 3D mazes, open treasure chests, learn magic, and defeat the dragon waiting on B4F!
+
+Controls
+Up/Down: walk forward/back
+Left/Right: turn
+A: menu / OK
+B: map / cancel
+
+Tips
+- Every monster has a weakness. Try different magic and weapons.
+- Gear names show two power ranks (A is lowest, Z is highest) and an element: F=fire, I=ice, T=thunder, P=poison, H=heal, A=all, N=none.
+- Progress is saved automatically, but if you die, your hero is gone for good!
+- Beat the dragon to take on a harder dungeon with the same hero.
+
+Author: Zanpinocchi
+Made with Claude Code (AI-assisted)
+Version: 1.0
