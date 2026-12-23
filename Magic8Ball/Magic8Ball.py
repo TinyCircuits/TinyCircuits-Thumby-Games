@@ -1,7 +1,9 @@
 #### !!!! BLOCKLY EXPORT !!!! ####
+from thumby import reset
 from thumbyGraphics import display
 from thumbySprite import Sprite
 import thumbyButton as buttons
+import thumby
 import time
 import random
 
@@ -58,6 +60,6 @@ while True:
     response = random.choice(responses)
     Draw_Response()
   if buttons.buttonB.justPressed():
-     thumby.reset()
+     reset()
 
 #### !!!! BLOCKLY EXPORT !!!! ####
