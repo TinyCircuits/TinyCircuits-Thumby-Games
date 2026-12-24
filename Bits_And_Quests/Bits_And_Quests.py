@@ -1,6 +1,6 @@
 import gc, sys
 
-GAME_DIR = "/Games/Bits & Quests"
+GAME_DIR = "/Games/Bits_And_Quests"
 if GAME_DIR not in sys.path:
     sys.path.append(GAME_DIR)
 

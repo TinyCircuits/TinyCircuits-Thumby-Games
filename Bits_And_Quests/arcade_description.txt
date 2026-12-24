@@ -7,12 +7,13 @@ Help our unknown hero to gain more respect while he's also chosen for a great ta
 
 Use the directional to navigate, confirm with A and cancel with B.
 Press A to attack in battle, or B to open the HUD for more options.
+Inspect suspect rooms with A.
 
 Remember to Always get back to safety to Rest and Save at a Camp (only heals HP) or an Inn (heals HP and MP).
 
 Explore and discover secrets, get stronger and stronger and fulfill your destiny!
 
-Please, note that it won't work with the emulator since many other files are needed.
+Please, note that it won't work with the emulator since many other files are needed and almost all of them are binary files (due to memory issues, since it's a long and complex game for the console, this was the best solution).
 
 Author: Rômulo Machado
 Version: 1.0 2026
