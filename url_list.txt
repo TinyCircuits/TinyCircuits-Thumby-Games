@@ -340,7 +340,7 @@ https://raw.githubusercontent.com/TinyCircuits/TinyCircuits-Thumby-Games/master/
 https://raw.githubusercontent.com/TinyCircuits/TinyCircuits-Thumby-Games/master/EscapeRoom2/EscapeRoom2.py
 
 NAME=Thexecutor
-https://raw.githubusercontent.com/TinyCircuits/TinyCircuits-Thumby-Games/master/Thexecutor/Thexecuter.py
+https://raw.githubusercontent.com/TinyCircuits/TinyCircuits-Thumby-Games/master/Thexecutor/Thexecutor.py
 https://raw.githubusercontent.com/TinyCircuits/TinyCircuits-Thumby-Games/master/Thexecutor/audio.py
 https://raw.githubusercontent.com/TinyCircuits/TinyCircuits-Thumby-Games/master/Thexecutor/arcade_description.txt
 https://raw.githubusercontent.com/TinyCircuits/TinyCircuits-Thumby-Games/master/Thexecutor/arcade_title_video.webm
@@ -769,7 +769,7 @@ https://raw.githubusercontent.com/TinyCircuits/TinyCircuits-Thumby-Games/master/
 
 NAME=TinyBuzzer
 https://raw.githubusercontent.com/TinyCircuits/TinyCircuits-Thumby-Games/master/TinyBuzzer/arcade_description.txt
-https://raw.githubusercontent.com/TinyCircuits/TinyCircuits-Thumby-Games/master/TinyBuzzer/Buzzer.py
+https://raw.githubusercontent.com/TinyCircuits/TinyCircuits-Thumby-Games/master/TinyBuzzer/TinyBuzzer.py
 https://raw.githubusercontent.com/TinyCircuits/TinyCircuits-Thumby-Games/master/TinyBuzzer/arcade_title_image.png
 
 NAME=TinyFreddy
