@@ -1,0 +1,6 @@
+Worm
+
+Worm your way around with the d-pad and eat the plums without colliding into yourself.
+
+Author: Dave Birdsall
+Version: 1.0 - initial version (27/12/2026)
