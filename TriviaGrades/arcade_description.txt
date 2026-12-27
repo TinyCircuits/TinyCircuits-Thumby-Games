@@ -1,0 +1,5 @@
+Title: Trivia Grades
+Creator: lightskater
+Version: 1.0
+Description: Pick a grade from 1st through 6th and answer 10 randomly selected math questions. Earn 10 points per correct answer and aim for a perfect score!
+Controls: A changes grade, B starts. A/B select answers.
