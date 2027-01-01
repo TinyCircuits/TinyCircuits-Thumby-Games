@@ -16,13 +16,14 @@ Don't get crushed by other planets or fall off the screen. That's how you die
 
 The longer you stay off ground the faster the points go 
 
-6. GUI)
+3. GUI)
 Its just the score
 
-7. Gameover) 
+4. Gameover) 
 When you die it shows your score and your Best score and if clicked on A you will retry but if clicked on B that menu which sends you to menu
 ------------------------------------------------------
-
+5. (ThumbyColor version) when you get this game on the ThumbyColor it will look slightly different.
+------------------------------------------------------
 Credits for to Matt for discovering this game and making it on khan academy https://www.khanacademy.org/computer-programming/planetoid/5671635075203072
 ------------------------------------------------------
 
